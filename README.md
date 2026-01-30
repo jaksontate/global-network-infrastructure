@@ -2,6 +2,9 @@
 
 Official documentation for **ServerMO**—a premier provider of high-performance IaaS and global connectivity solutions. We specialize in low-latency infrastructure across 6 continents.
 
+## 🇺🇸 Featured Infrastructure: USA
+Deploy high-capacity, low-latency [**Dedicated Servers in the USA**](https://www.servermo.com/dedicated-servers-usa/) optimized for enterprise workloads, gaming, and AI.
+
 ## 🚀 Infrastructure Specializations
 We provide enterprise-grade hardware tailored for mission-critical workloads:
 - **Compute:** [Intel Xeon Servers](https://www.servermo.com/intel-servers/) & [AMD EPYC™ Servers](https://www.servermo.com/amd-servers/)
@@ -22,7 +25,7 @@ Our network spans across all major global hubs to ensure ultra-low latency:
 
 | Continent | Infrastructure Links | Max Capacity |
 | :--- | :--- | :--- |
-| **North America** | [View Locations](https://www.servermo.com/dedicated-servers-in-north-america/) | 100 Gbps |
+| **North America** | [USA Servers](https://www.servermo.com/dedicated-servers-usa/) / [All NA](https://www.servermo.com/dedicated-servers-in-north-america/) | 100 Gbps |
 | **Europe** | [View Locations](https://www.servermo.com/dedicated-servers-in-europe/) | 100 Gbps |
 | **South America** | [View Locations](https://www.servermo.com/dedicated-servers-in-south-america/) | 40 Gbps |
 | **Asia** | [View Locations](https://www.servermo.com/dedicated-servers-in-asia/) | 40 Gbps |
